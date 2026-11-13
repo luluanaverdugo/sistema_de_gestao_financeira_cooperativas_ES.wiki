@@ -1,6 +1,6 @@
 ### Navegação do Projeto
 * [[Visão Geral (Home)|Home]]
-* [[Releases e Sprints|Planejamento-Releases]]
+* [[Releases e Sprints|Planejamento-Releases]
 
 ---
 ### Links Rápidos
