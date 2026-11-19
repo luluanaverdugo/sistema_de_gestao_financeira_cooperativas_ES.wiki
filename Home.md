@@ -13,7 +13,7 @@
 | :--- | :--- | :--- |
 | Luana Verdugo | [Ex: Product Owner / Front-end / Documentação] | [@luluanaverdugo](https://github.com/seu-usuario) |
 | Bernardo Cesar | [Ex: Scrum Master / Back-end] | [@Becepop](https://github.com/Becepop) |
-| Rafael Hnerique | [Ex: QA / Banco de Dados / Arquitetura] | [@RafaelGuilhermeDev](https://github.com/RafaelGuilhermeDev) |
+| Rafael Henrique | [Ex: QA / Banco de Dados / Arquitetura] | [@RafaelGuilhermeDev](https://github.com/RafaelGuilhermeDev) |
 
 ---
 
@@ -31,9 +31,9 @@ O desenvolvimento do MVP está estruturado em **3 Releases** distribuídas ao lo
 
 | Release | Sprint | Duração | Foco Principal da Entrega |
 | :--- | :--- | :--- | :--- |
-| **Release 1** | Sprint R1 | 2 semanas | Primeira versão funcional (Core do MVP e funcionalidades de prioridade máxima). |
-| **Release 2** | Sprint 1R2 | 1 semana | Expansão de funcionalidades secundárias e integrações. |
-| **Release 2** | Sprint 2R2 | 1 semana | Consolidação de funcionalidades da R2, testes e correção de defeitos iniciais. |
-| **Release 3** | Sprint 1R3 | 1 semana | Finalização do escopo do MVP, tratamento de dívidas técnicas e refatoração. |
+| **Release 1** | Sprint R1 | 2 semanas |Modelagem de dados, autenticação, cadastro de usuário e categorias básicas. |
+| **Release 2** | Sprint 1R2 | 1 semana | Cadastro e edição de entradas/saídas, extrato mensal e cálculo de saldos. |
+| **Release 3** | Sprint 2R2 | 1 semana | Filtros, subcategorias, exclusões com validação, testes de consistência; início do planejamento se o núcleo estiver estável. |
+| **Release 4** | Sprint 1R3 | 1 semana | Correções e testes ponta a ponta; entrega estável de P1 e conforme capacidade, versão básica de P2. |
 
 👉 **Acesse o detalhamento completo das tarefas e requisitos por Sprint na página [[Planejamento de Releases|Planejamento-Releases]].**
