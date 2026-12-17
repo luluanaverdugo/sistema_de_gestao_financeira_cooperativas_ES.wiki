@@ -1,7 +1,7 @@
 ### Navegação do Projeto
 * [[Visão Geral (Home)|Home]]
 * [[Releases e Sprints|Planejamento-Releases]]
-
+* [[Dividas Técnicas|Dividas-Técnicas]]
 ---
 ### Links Rápidos
 * [Repositório do Código](https://github.com/luluanaverdugo/sistema_de_gestao_financeira_cooperativas_ES)
