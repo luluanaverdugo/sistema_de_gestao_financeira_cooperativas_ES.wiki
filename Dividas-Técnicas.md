@@ -13,7 +13,7 @@
 
 | ID | Dívida Técnica (DT) | Tipo / Classificação | Origem | Impacto | Situação Atual | Tarefa no Kanban |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **DT-01** | **Endpoint/fluxo de cadastro de novos usuários (RF01/UC01) pendente no back-end** | Requisitos / Back-end | Intencional | Alto | **Em andamento** | `[DT-01] Finalizar cadastro de novos usuários no back-end` |
+| **DT-01** | **Endpoint/fluxo de cadastro de novos usuários (RF01/UC01) pendente no back-end** | Requisitos / Back-end | Intencional | Alto | **Em Revisão** | `[DT-01] Finalizar cadastro de novos usuários no back-end` |
 | **DT-02** | **Uso de `parseFloat` / ponto flutuante nos cálculos do front-end (RNF03)** | Código / Requisitos | Não intencional | Médio | **Em andamento** | `[DT-02] Substituir cálculos em float por centavos inteiros` |
 | **DT-03** | **Ausência de testes automatizados no front-end para Contexts e regras (RNF07)** | Testes | Intencional | Alto | **Pendente** | `[DT-03] Criar testes unitários com Jest para Contexts` |
 | **DT-04** | **Requisitos de acessibilidade no app (ajuste de fonte - RNF12)** | Requisitos / Interface | Não intencional | Médio | **Em andamento** | `[DT-04] Adicionar ajuste de fonte em Configurações` |
