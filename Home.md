@@ -11,9 +11,9 @@
 
 | Integrante | Papel / Responsabilidade Principal | GitHub |
 | :--- | :--- | :--- |
-| Luana Verdugo | [Ex: Product Owner / Front-end / Documentação] | [@luluanaverdugo](https://github.com/seu-usuario) |
-| Bernardo Cesar | [Ex: Scrum Master / Back-end] | [@Becepop](https://github.com/Becepop) |
-| Rafael Henrique | [Ex: QA / Banco de Dados / Arquitetura] | [@RafaelGuilhermeDev](https://github.com/RafaelGuilhermeDev) |
+| Luana Verdugo | [Ex: Front-end / Documentação] | [@luluanaverdugo](https://github.com/seu-usuario) |
+| Bernardo Cesar | [Ex: Banco de Dados / Back-end] | [@Becepop](https://github.com/Becepop) |
+| Rafael Henrique | [Ex: Back-end] | [@RafaelGuilhermeDev](https://github.com/RafaelGuilhermeDev) |
 
 ---
 
